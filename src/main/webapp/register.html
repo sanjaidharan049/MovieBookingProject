@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Booking Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f6;
+            padding: 30px;
+        }
+        .card {
+            width: 500px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #cccccc;
+        }
+        h3 { color: #315879; }
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 7px;
+            box-sizing: border-box;
+        }
+        .option {
+            display: inline-block;
+            width: auto;
+        }
+        button {
+            background: #315879;
+            color: white;
+            border: 0;
+            padding: 8px 18px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h3>Movie Booking Registration</h3>
+
+    <form action="exercise1/RegisterServlet" method="post">
+
+        <label>Customer Name</label>
+        <input type="text" name="customerName" required>
+
+        <label>Phone Number</label>
+        <input type="text" name="phone" pattern="[0-9]{10}" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Movie Name</label>
+        <select name="movie" required>
+            <option value="">Select Movie</option>
+            <option value="Leo">Leo</option>
+            <option value="Jailer">Jailer</option>
+            <option value="Vikram">Vikram</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label>Show Time</label>
+        <input class="option" type="radio" name="showTime"
+               value="Morning" required> Morning
+        <input class="option" type="radio" name="showTime"
+               value="Afternoon"> Afternoon
+        <input class="option" type="radio" name="showTime"
+               value="Evening"> Evening
+
+        <label>Snacks</label>
+        <input class="option" type="checkbox" name="snacks"
+               value="Popcorn"> Popcorn
+        <input class="option" type="checkbox" name="snacks"
+               value="Cool Drink"> Cool Drink
+        <input class="option" type="checkbox" name="snacks"
+               value="Nachos"> Nachos
+
+        <label>Special Request</label>
+        <textarea name="comments"></textarea>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+</body>
+</html>

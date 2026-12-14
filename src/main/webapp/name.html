@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enter Your Name</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f6;
+            padding: 30px;
+        }
+        .card {
+            width: 500px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+        h3 { color: #315879; }
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+        input {
+            width: 100%;
+            padding: 7px;
+            box-sizing: border-box;
+        }
+        button {
+            background: #315879;
+            color: white;
+            border: 0;
+            padding: 8px 18px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h3>Enter Your Name</h3>
+
+    <form action="exercise3/SaveServlet" method="post">
+
+        <label>Username</label>
+        <input type="text" name="username"
+               pattern="[A-Za-z0-9]+" required>
+
+        <button type="submit">Save</button>
+    </form>
+</div>
+</body>
+</html>
