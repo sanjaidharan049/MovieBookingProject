@@ -1,6 +1,6 @@
 # 🎬 Movie Booking Project
 
-![Movie Booking Banner](movie-booking-banner.png)
+![Movie Booking Banner](./moovie%20booking%20banner.jpeg)
 
 ## 🍿 About the Project
 
