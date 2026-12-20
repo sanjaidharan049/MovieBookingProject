@@ -1,18 +1,21 @@
-Movie Booking Project
+# 🎬 Movie Booking Project
 
-Project Description
+![Movie Booking Banner](movie-booking-banner.png)
 
-Movie Booking Project is a web-based application designed to make movie ticket booking simple and convenient for users.
+## 🍿 About the Project
 
-Features
+Book your favourite movies, explore cinema
+and enjoy a simple movie booking experience.
+
+## ✨ Key Features
 
 - User Registration
-- User Login
-- Movie Details
+- Secure User Login
+- Movie Information
 - Ticket Booking
 - Booking Management
 
-Technologies Used
+## 💻 Tech Stack
 
 - Java
 - Java Servlet
@@ -21,12 +24,16 @@ Technologies Used
 - Apache Tomcat
 - Eclipse IDE
 
-Tools Used
+## 🎯 Project Vision
 
-- Eclipse IDE
-- GitHub
+Making movie ticket booking simple,
+convenient and user-friendly.
 
-Project Objective
+## 🚀 Future Enhancements
 
-The main objective of this project is to provide a simple and user-friendly platform for booking movie tickets online.
+- Online Payment Integration
+- Seat Selection
+- Movie Reviews and Ratings
 
+---
+⭐ Thanks for visiting my project!
